@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>つえ ─ 老後の備え 仕組みづくり支援 | 行政書士 吉岡康生事務所</title>
+<meta name="description" content="お子さんのいないご夫婦、ご家族が遠くにお住まいの方へ。遺言・任意後見・見守り・亡くなったあとのことを、誰に何を頼むかまで一緒に組み立てます。ご相談はご契約まで無料。行政書士 吉岡康生事務所（兵庫県川西市）">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@500;700&family=EB+Garamond:ital@0;1&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#1a2744; --navy-light:#243360; --gold:#b8973e; --gold-light:#d4b06a;
+    --cream:#f8f5ef; --white:#fff; --text:#2c2c2c; --text-light:#5a5a5a; --border:#e0d8cc;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  body{font-family:'Noto Sans JP',sans-serif; color:var(--text); background:var(--cream); line-height:1.9; -webkit-font-smoothing:antialiased;}
+  .wrap{max-width:880px; margin:0 auto; padding:0 20px;}
+  h1,h2,h3{font-family:'Noto Serif JP',serif; color:var(--navy); line-height:1.45;}
+  a{color:var(--gold);}
+  .back{display:block; background:var(--navy); color:var(--gold-light); font-size:13px; padding:10px 20px; text-decoration:none;}
+
+  header.hero{background:var(--navy); color:var(--white); padding:48px 20px 46px; text-align:center;}
+  header.hero .eyebrow{font-family:'EB Garamond',serif; letter-spacing:.18em; color:var(--gold-light); font-size:14px; text-transform:uppercase;}
+  header.hero h1{color:var(--white); font-size:32px; margin:10px 0 4px;}
+  header.hero .sub{color:var(--gold-light); font-family:'Noto Serif JP',serif; font-size:17px; margin-bottom:16px;}
+  header.hero p{color:#e8e4db; font-size:15px; max-width:660px; margin:0 auto;}
+  header.hero .office{margin-top:16px; font-size:13px; color:var(--gold-light);}
+  .hero-cta{display:inline-block; margin-top:22px; background:var(--gold); color:var(--white); font-family:'Noto Serif JP',serif; font-weight:700; padding:14px 34px; border-radius:10px; text-decoration:none;}
+
+  section{padding:48px 0;}
+  section:nth-of-type(even){background:var(--white);}
+  section h2{font-size:23px; text-align:center; margin-bottom:6px;}
+  .lead{text-align:center; color:var(--text-light); font-size:14.5px; margin-bottom:26px;}
+  .gold-rule{width:54px; height:3px; background:var(--gold); margin:12px auto 24px; border-radius:2px;}
+
+  .who{display:grid; grid-template-columns:repeat(3,1fr); gap:14px;}
+  .who div{background:var(--white); border:1px solid var(--border); border-radius:12px; padding:18px 16px; font-size:14.5px;}
+  section:nth-of-type(even) .who div{background:var(--cream);}
+  .who b{display:block; font-family:'Noto Serif JP',serif; color:var(--navy); font-size:16px; margin-bottom:4px;}
+
+  .worry{background:var(--cream); border-left:4px solid var(--gold); border-radius:0 12px 12px 0; padding:18px 20px; font-size:14.5px; margin-bottom:22px;}
+
+  .can{display:grid; grid-template-columns:1fr 1fr; gap:14px;}
+  .can-item{background:var(--cream); border:1px solid var(--border); border-radius:12px; padding:18px;}
+  .can-item .n{font-family:'EB Garamond',serif; color:var(--gold); font-size:24px; font-weight:700; line-height:1;}
+  .can-item h3{font-size:16.5px; margin:6px 0 4px;}
+  .can-item p{font-size:13.5px; color:var(--text-light);}
+
+  figure{margin:18px 0;}
+  figure img{width:100%; border:1px solid var(--border); border-radius:10px; display:block; background:#fff;}
+  figcaption{font-size:12.5px; color:var(--text-light); margin-top:6px; text-align:center;}
+  .figs{display:grid; grid-template-columns:1fr 1fr; gap:14px;}
+
+  .flow{display:grid; grid-template-columns:repeat(4,1fr); gap:12px;}
+  .flow-step{background:var(--white); border:1px solid var(--border); border-radius:12px; padding:16px 12px; text-align:center;}
+  .flow-step .num{font-family:'EB Garamond',serif; font-size:26px; color:var(--gold); font-weight:700;}
+  .flow-step h3{font-size:15px; margin:2px 0 6px;}
+  .flow-step p{font-size:12.5px; color:var(--text-light);}
+
+  .fee-table{width:100%; border-collapse:collapse; font-size:14px; background:var(--cream); border-radius:12px; overflow:hidden;}
+  .fee-table th,.fee-table td{padding:11px 14px; text-align:left; border-bottom:1px solid var(--border); vertical-align:top;}
+  .fee-table th{background:var(--navy); color:var(--white); font-family:'Noto Serif JP',serif; font-weight:500;}
+  .fee-table td:nth-child(2){white-space:nowrap; font-weight:700; color:var(--navy);}
+  .fee-table .note{font-size:12.5px; color:var(--text-light);}
+  .fee-note{font-size:12.5px; color:var(--text-light); margin-top:10px;}
+
+  .pro{display:grid; grid-template-columns:repeat(3,1fr); gap:12px;}
+  .pro div{background:var(--cream); border:1px solid var(--border); border-radius:12px; padding:14px; font-size:13.5px;}
+  .pro b{color:var(--navy); font-family:'Noto Serif JP',serif;}
+  ul.plain{padding-left:1.3em; font-size:14px;}
+  ul.plain li{margin:4px 0;}
+
+  #contact{background:var(--navy) !important; color:var(--white); text-align:center;}
+  #contact h2{color:var(--white);}
+  #contact .lead{color:#e8e4db;}
+  .btn-cta{display:inline-block; background:var(--gold); color:var(--white); font-family:'Noto Serif JP',serif; font-weight:700; font-size:17px; padding:15px 36px; border-radius:10px; text-decoration:none; margin:6px;}
+  .contact-info{font-size:14px; color:#e8e4db; margin-top:16px;}
+  .contact-info a{color:var(--gold-light);}
+  footer{background:#14203a; color:#a9b2c4; font-size:12px; padding:26px 20px; text-align:center;}
+  footer .discl{max-width:720px; margin:0 auto 10px;}
+
+  @media(max-width:700px){
+    .who,.can,.figs,.pro{grid-template-columns:1fr;}
+    .flow{grid-template-columns:1fr 1fr;}
+    header.hero h1{font-size:26px;} section h2{font-size:20px;}
+    .fee-table td:nth-child(2){white-space:normal;}
+  }
+</style>
+</head>
+<body>
+
+<a class="back" href="index.html">← 行政書士 吉岡康生事務所 トップへ</a>
+
+<header class="hero">
+  <div class="eyebrow">Tsue ─ Planning for Later Life</div>
+  <h1>つえ</h1>
+  <div class="sub">老後の備え 仕組みづくり支援</div>
+  <p>遺言・任意後見・見守り・亡くなったあとのこと。<br>
+     制度をひとつずつ選ぶだけでなく、<b style="color:#fff;">「誰に、何を頼むか」まで</b>一緒に組み立てます。</p>
+  <a class="hero-cta" href="#contact">まず、ご相談ください（ご契約まで無料）</a>
+  <div class="office">行政書士 吉岡康生事務所（兵庫県川西市）</div>
+</header>
+
+<!-- こんな方に -->
+<section>
+  <div class="wrap">
+    <h2>こんな方のためのサービスです</h2>
+    <div class="gold-rule"></div>
+    <div class="who">
+      <div><b>お子さんのいないご夫婦</b>どちらが先に亡くなるかで、財産の行き先が大きく変わることがあります。</div>
+      <div><b>ご家族が遠くにお住まいの方</b>毎日の見守りを頼める人が近くにいない。いざというとき誰に頼めばよいか。</div>
+      <div><b>親族の間で話し合いを避けたい方</b>相続人どうしの話し合い（遺産分割協議）をせずに済む形を考えたい。</div>
+    </div>
+  </div>
+</section>
+
+<!-- できること -->
+<section>
+  <div class="wrap">
+    <h2>お手伝いできること</h2>
+    <div class="gold-rule"></div>
+    <div class="worry">
+      「遺言を書けば安心」「任意後見を結べば安心」とは限りません。誰が・いつ・何をするのかが決まっていないと、いざというときに動けないことがあります。
+      「つえ」では、ご本人のご希望をうかがいながら、制度と人の組み合わせを設計します。
+    </div>
+    <div class="can">
+      <div class="can-item"><div class="n">01</div><h3>財産の行き先を「見える形」に</h3>
+        <p>遺言がない場合、どちらが先に亡くなると、最後に財産がどなたへ渡るのか。分かりやすい図と、たとえ話の金額でご説明します。</p></div>
+      <div class="can-item"><div class="n">02</div><h3>遺言の文案づくり</h3>
+        <p>「まず全部を配偶者に、先に亡くなっていたら○○に」といった予備の定めまで含めて、文案を作ります。作り方（法務局での保管・公正証書など）は、違いをご説明したうえでご本人が選びます。</p></div>
+      <div class="can-item"><div class="n">03</div><h3>誰に、何を頼むか</h3>
+        <p>物忘れが進んだとき（任意後見）、お金や家の管理、見守り、亡くなったあとの手続き（死後事務）を、どなたにお願いするか。遠くのご家族と地元の支えの役割分担を一緒に考えます。</p></div>
+      <div class="can-item"><div class="n">04</div><h3>地元の窓口へのつなぎ</h3>
+        <p>お住まいの地域を担当する地域包括支援センター・社会福祉協議会などをご案内します。冷蔵庫に貼れる「もしものときの連絡先」も作れます。</p></div>
+      <div class="can-item"><div class="n">05</div><h3>わたしの希望ノート</h3>
+        <p>介護・医療・お葬式・お墓などのご希望を、大きな字のノートにまとめます（法的な効力はありませんが、ご家族の道しるべになります）。</p></div>
+      <div class="can-item"><div class="n">06</div><h3>ご本人・ご家族向けの説明動画</h3>
+        <p>話し合った内容を、大きな字のスライドと音声付きの動画にまとめます。ご家族と一緒に、何度でも見返していただけます。</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 見本 -->
+<section>
+  <div class="wrap">
+    <h2>説明スライドの見本</h2>
+    <p class="lead">架空のご夫婦（ご主人のご兄弟2人、奥様のお姉さん1人）の例です。</p>
+    <div class="figs">
+      <figure><img src="images/tsue_rei.jpg" alt="たとえば財産が1,200万円なら、の説明表" loading="lazy"><figcaption>たとえ話の金額で、誰にいくら渡るかをご説明</figcaption></figure>
+      <figure><img src="images/tsue_zu.jpg" alt="どちらが先に亡くなるかで行き先が変わる図" loading="lazy"><figcaption>どちらが先に亡くなるかで、最後の行き先が変わることも</figcaption></figure>
+    </div>
+    <figure style="max-width:600px;margin:14px auto 0;"><img src="images/tsue_yuigon.jpg" alt="遺言で、まず全部を配偶者へ" loading="lazy"><figcaption>遺言でできることを、ご本人の言葉に近い形でご説明</figcaption></figure>
+    <p class="fee-note" style="text-align:center;">※ 図の割合・金額は、うかがった内容をもとにした見込みです。実際の相続人は戸籍で確かめます。</p>
+  </div>
+</section>
+
+<!-- 進め方 -->
+<section>
+  <div class="wrap">
+    <h2>進め方</h2>
+    <div class="gold-rule"></div>
+    <div class="flow">
+      <div class="flow-step"><div class="num">1</div><h3>ご相談</h3><p>ご家族の状況とご心配をうかがいます。ご契約までは何時間でも無料です。</p></div>
+      <div class="flow-step"><div class="num">2</div><h3>お一人ずつのお話</h3><p>財産の行き先や頼りたい方は、ご本人だけの場でもおうかがいします。</p></div>
+      <div class="flow-step"><div class="num">3</div><h3>仕組みの設計</h3><p>ご提案書と説明スライド・動画で、ご家族と一緒に確かめます。</p></div>
+      <div class="flow-step"><div class="num">4</div><h3>書類づくり</h3><p>遺言・任意後見・見守り・死後事務の文案を作ります。</p></div>
+    </div>
+    <p class="fee-note" style="text-align:center;margin-top:16px;">急いで決める必要はありません。ご自身のご希望を、ご自身の言葉で残せるうちに、選択肢を知っておくことが大切です。</p>
+  </div>
+</section>
+
+<!-- 料金 -->
+<section id="fees">
+  <div class="wrap">
+    <h2>料金</h2>
+    <div class="gold-rule"></div>
+    <table class="fee-table">
+      <tr><th>項目</th><th>料金</th><th>備考</th></tr>
+      <tr><td>ご相談（初回から、ご契約まで）</td><td>無料</td><td class="note">ご契約まで、何時間でも無料です</td></tr>
+      <tr><td>設計パック</td><td>20,000円</td><td class="note">聞き取り・ご提案書・説明スライド／動画</td></tr>
+      <tr><td>遺言の文案</td><td>15,000円</td><td class="note">1通あたり。自筆（法務局保管用）または公正証書用。設計パックで決めた内容の文案です</td></tr>
+      <tr><td>任意後見・財産管理・見守り契約の文案</td><td>20,000円</td><td class="note">1契約あたり</td></tr>
+      <tr><td>死後事務委任契約の文案</td><td>20,000円</td><td class="note"></td></tr>
+      <tr><td>電話の見守り</td><td>1,000円</td><td class="note">月額（月1回のお電話）</td></tr>
+      <tr><td>訪問の見守り</td><td>3,000円</td><td class="note">1回あたり（交通費は別）</td></tr>
+      <tr><td>死後事務の実施</td><td>30,000円〜</td><td class="note">お引き受けする事務の内容により、事前にお見積り</td></tr>
+      <tr><td>出張の交通費</td><td>実費</td><td class="note">公共交通機関の往復運賃</td></tr>
+    </table>
+    <p class="fee-note">
+      ※ 表示の料金が、お支払いいただく総額です（当事務所は消費税の免税事業者です）。／
+      ※ 公証人の手数料、法務局の保管手数料（1通3,900円）、戸籍などの取得費、証人の謝礼は別にかかります。／
+      ※ 相続人・財産の調査、公証役場との調整・証人の手配まで含めたご依頼は、<a href="index.html#fees">遺言書作成サポート</a>の料金でご案内します。／
+      ※ 見守り・死後事務は、ご契約の前に重要事項説明書をお渡しして説明します。寄附や遺贈をご契約の条件にすることはありません。
+    </p>
+  </div>
+</section>
+
+<!-- 連携・情報 -->
+<section>
+  <div class="wrap">
+    <h2>ほかの専門家との連携と、情報の取り扱い</h2>
+    <div class="gold-rule"></div>
+    <div class="pro">
+      <div><b>税金</b><br>相続税・信託の課税は、税理士と連携します。</div>
+      <div><b>登記</b><br>不動産の名義変更や信託の登記は、司法書士と連携します。</div>
+      <div><b>争いごと</b><br>ご親族の間で争いになった場合の交渉は、弁護士にお引き継ぎします。</div>
+    </div>
+    <ul class="plain" style="margin-top:18px;">
+      <li>行政書士として、遺言・契約書などの文案づくりと、仕組みの設計をお手伝いします。判断能力の評価や、遺言の有効・無効の判断はいたしません。</li>
+      <li>ご家族・財産のお話は、事務所のパソコンの中で暗号化して保管し、そのままの形で外部に送ることはありません。検討にAIを用いる場合は、お名前・住所・生年月日などを伏せた文面だけを、行政書士が送る前に確かめたうえで送ります。</li>
+      <li>当事務所が遺言執行者・任意後見人などを兼ねる場合は、その旨と報酬を書面でご説明します。</li>
+    </ul>
+  </div>
+</section>
+
+<!-- お問い合わせ -->
+<section id="contact">
+  <div class="wrap">
+    <h2>まずは、ご相談から</h2>
+    <p class="lead">「うちの場合はどうなる？」――ご家族の状況をお聞かせください。ご契約までは無料です。</p>
+    <a class="btn-cta" href="https://docs.google.com/forms/d/e/1FAIpQLSfAKnn8DYUFnh8tmZ0yetswQxMJU8CHRkjS6hzGEoDF_lioIA/viewform" target="_blank" rel="noopener">✉ 相談フォームから予約</a>
+    <a class="btn-cta" href="tel:0727416693">☎ 072-741-6693</a>
+    <div class="contact-info">
+      行政書士 吉岡康生事務所　〒666-0133 兵庫県川西市鴬台2-1-82<br>
+      メール：<a href="mailto:yasuo@yoshioka-gyosei.jp">yasuo@yoshioka-gyosei.jp</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="discl">
+    本ページの内容は一般的なご案内です。相続人・相続分・手続は、戸籍や財産の状況、法改正によって変わります。個別の事情は、ご相談のうえでご説明します。
+  </div>
+  © 行政書士 吉岡康生事務所
+</footer>
+
+</body>
+</html>
