@@ -4,6 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>行政書士 吉岡康生事務所</title>
+<meta name="description" content="兵庫県川西市の行政書士。相続・遺言、在留資格、補助金の手続きを、元新聞記者の行政書士が丁寧に進めます。初回のご相談は時間制限なし・無料です。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@300;400;600;700&family=Noto+Sans+JP:wght@300;400;500&family=EB+Garamond:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
 <style>
@@ -1053,6 +1054,34 @@
     .flow-circle { width: 64px; height: 64px; margin: 0; grid-row: span 4; }
     .flow-icon { width: 30px; height: 30px; }
   }
+
+  /* ── 2026-11-30 スマホの相談ボタン・見出しの改行 ── */
+  .mobile-cta { display: none; }
+  @media (max-width: 768px) {
+    #hero { padding: 100px 20px 80px; }
+    .hero-catch { font-size: 22px; letter-spacing: 0.04em; }
+    .mobile-cta {
+      display: flex;
+      position: fixed;
+      left: 0; right: 0; bottom: 0;
+      z-index: 99;
+      background: var(--navy);
+      border-top: 1px solid rgba(184,151,62,0.4);
+      padding-bottom: env(safe-area-inset-bottom);
+    }
+    .mobile-cta a {
+      flex: 1;
+      text-align: center;
+      padding: 14px 8px;
+      font-size: 14px;
+      letter-spacing: 0.08em;
+      text-decoration: none;
+      color: var(--white);
+      font-weight: 400;
+    }
+    .mobile-cta a.cta-main { background: var(--gold); color: var(--navy); font-weight: 500; }
+    body { padding-bottom: 52px; }
+  }
 </style>
 </head>
 <body>
@@ -1123,12 +1152,11 @@
     </div>
     <h1 class="hero-catch">
       <span style="display:inline-block">相続・在留資格・補助金の</span><span style="display:inline-block">手続きを、</span><br>
-      <em>わかりやすく、丁寧に。</em>
+      <em><span style="display:inline-block">わかりやすく、</span><span style="display:inline-block">丁寧に。</span></em>
     </h1>
     <p class="hero-sub">
-      兵庫・大阪を中心に、相続・在留資格・補助金・ライフプランの<br>
-      ご相談を承ります。<br>
-      初回のご相談は、時間に制限なく、料金をいただきません。
+      <span style="display:inline-block">兵庫・大阪を中心に、</span><span style="display:inline-block">相続・在留資格・補助金・ライフプランの</span><span style="display:inline-block">ご相談を承ります。</span><br>
+      <span style="display:inline-block">初回のご相談は、</span><span style="display:inline-block">時間に制限なく、</span><span style="display:inline-block">料金をいただきません。</span>
     </p>
     <a href="#contact" class="hero-cta">まず、ご相談ください</a>
   </div>
@@ -1570,12 +1598,12 @@
         </div>
         <div class="contact-block">
           <div class="contact-block-label">Tel</div>
-          <div class="contact-block-val">072-741-6693</div>
+          <div class="contact-block-val"><a href="tel:0727416693" style="color:inherit;text-decoration:none;">072-741-6693</a></div>
           <div class="contact-block-note">FAX 072-741-6693　／　平日 9:00〜18:00</div>
         </div>
         <div class="contact-block">
           <div class="contact-block-label">E-mail</div>
-          <div class="contact-block-val" style="font-size:14px;">yasuo@yoshioka-gyosei.jp</div>
+          <div class="contact-block-val" style="font-size:14px;"><a href="mailto:yasuo@yoshioka-gyosei.jp" style="color:inherit;text-decoration:none;">yasuo@yoshioka-gyosei.jp</a></div>
           <div class="contact-block-note">24時間受付、2営業日以内に返信</div>
         </div>
         <div class="contact-block">
@@ -1603,6 +1631,12 @@
     <div class="footer-copy">© 2025 Yoshioka Yasuo Administrative Scrivener Office. All rights reserved.</div>
   </div>
 </footer>
+
+<!-- スマホ用 相談ボタン（2026-11-30） -->
+<div class="mobile-cta">
+  <a href="tel:0727416693">電話する</a>
+  <a href="#contact" class="cta-main">無料相談を申し込む</a>
+</div>
 
 <script>
   function toggleFaq(el) {
