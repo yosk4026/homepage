@@ -10,6 +10,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet" />
 
 <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+<style type="text/tailwindcss">@theme { --text-xs: 0.875rem; --text-xs--line-height: 1.5; } /* 2026-12-03 小さい文字(text-xs)を14pxに */</style>
 <script crossorigin src="https://cdnjs.cloudflare.com/ajax/libs/react/18.3.1/umd/react.production.min.js"></script>
 <script crossorigin src="https://cdnjs.cloudflare.com/ajax/libs/react-dom/18.3.1/umd/react-dom.production.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/babel-standalone/7.25.6/babel.min.js"></script>
@@ -99,7 +100,7 @@
   .badge-new {
     display: inline-flex; align-items: center;
     background: #fef3c7; border: 1px solid #fbbf24; color: #92400e;
-    font-size: 10px; font-weight: 700; padding: 1px 6px; border-radius: 2px;
+    font-size: 14px; font-weight: 700; padding: 1px 6px; border-radius: 2px;
     letter-spacing: 0.04em; vertical-align: middle; margin-left: 4px;
   }
 
@@ -114,7 +115,7 @@
 
   .tag-pill {
     display: inline-flex; align-items: center; gap: 3px;
-    font-size: 10px; font-weight: 700; padding: 2px 8px; border-radius: 20px;
+    font-size: 14px; font-weight: 700; padding: 2px 8px; border-radius: 20px;
     letter-spacing: 0.05em;
   }
 
@@ -413,11 +414,11 @@ function generateWordReport(input, result, clientName, candidateName) {
       判定：<span style="color:${result.rank==='A'?'#065f46':result.rank==='B'?'#92400e':'#991b1b'};">${rankStyle.labelFull}</span>
     </p>
     <p style="margin:8px 0 0 0; font-size:14px;">総合スコア：${result.totalScore} / ${result.maxScore}点（${(result.scoreRate*100).toFixed(1)}%）</p>
-    <p style="margin:8px 0 0 0; font-size:13px; color:#44403c;">${t.ranks[result.rank]}</p>
+    <p style="margin:8px 0 0 0; font-size:16px; color:#44403c;">${t.ranks[result.rank]}</p>
     ${result.instantFail?`<p style="margin:12px 0 0 0; color:#991b1b; font-weight:bold;">⚠ ${result.instantFailReason}</p>`:""}
   </div>
   <h2 style="font-family:'Shippori Mincho',serif; color:#991b1b; border-left:5px solid #991b1b; padding-left:12px;">スコア内訳</h2>
-  <table style="width:100%; border-collapse:collapse; margin-bottom:25px; font-size:13px;">
+  <table style="width:100%; border-collapse:collapse; margin-bottom:25px; font-size:16px;">
     <tr style="background:#fafaf9;">
       <th style="border:1px solid #999; padding:6px; text-align:left;">評価軸</th>
       <th style="border:1px solid #999; padding:6px; text-align:left;">選択内容</th>
@@ -428,16 +429,16 @@ function generateWordReport(input, result, clientName, candidateName) {
   ${deficienciesHtml}
   ${recommendationsHtml}
   <h2 style="font-family:'Shippori Mincho',serif; color:#991b1b; border-left:5px solid #991b1b; padding-left:12px; margin-top:30px;">法的根拠</h2>
-  <ul style="font-size:12px; color:#44403c;">${legalHtml}</ul>
-  <div style="margin-top:40px; padding:15px; background:#fef3c7; border:1px solid #fcd34d; font-size:11px;">
+  <ul style="font-size:14px; color:#44403c;">${legalHtml}</ul>
+  <div style="margin-top:40px; padding:15px; background:#fef3c7; border:1px solid #fcd34d; font-size:14px;">
     <strong>本診断について：</strong>本診断は、入力情報をもとに出入国在留管理庁公表の最新基準に照らして特定技能1号の適合性を機械的に評価した参考情報です。最終的な許否判断は出入国在留管理局の審査によります。個別案件の正式な見解は、必ず行政書士にご相談ください。<br /><br />
     個人情報・企業情報は行政書士法第12条（守秘義務）に基づき厳重に管理されます。
   </div>
   <div style="margin-top:50px; padding-top:20px; border-top:2px solid #991b1b; text-align:center;">
     <p style="font-family:'Shippori Mincho',serif; font-size:16px; font-weight:bold; margin:0;">行政書士 吉岡康生事務所</p>
-    <p style="font-size:12px; margin:6px 0 0 0; color:#57534e;">登録番号 第25306704号 ／ 兵庫県行政書士会阪神支部 ／ 申請取次行政書士</p>
-    <p style="font-size:12px; margin:6px 0 0 0; color:#57534e;">TEL：072-741-6693 ／ Email：yasuo@yoshioka-gyosei.jp ／ 平日9:00〜18:00（土日祝休）</p>
-    <p style="font-size:10px; margin:10px 0 0 0; color:#a8a29e;">判定エンジン v${REQUIREMENTS.version} ／ 最終更新 ${REQUIREMENTS.last_updated}</p>
+    <p style="font-size:14px; margin:6px 0 0 0; color:#57534e;">登録番号 第25306704号 ／ 兵庫県行政書士会阪神支部 ／ 申請取次行政書士</p>
+    <p style="font-size:14px; margin:6px 0 0 0; color:#57534e;">TEL：072-741-6693 ／ Email：yasuo@yoshioka-gyosei.jp ／ 平日9:00〜18:00（土日祝休）</p>
+    <p style="font-size:12px; margin:10px 0 0 0; color:#a8a29e;">判定エンジン v${REQUIREMENTS.version} ／ 最終更新 ${REQUIREMENTS.last_updated}</p>
   </div>
 </body>
 </html>`;
