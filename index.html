@@ -11,7 +11,7 @@
   :root {
     --navy: #1a2744;
     --navy-light: #243360;
-    --gold: #b8973e;
+    --gold: #b8973e; --gold-text:#806420;
     --gold-light: #d4b06a;
     --cream: #f8f5ef;
     --white: #ffffff;
@@ -228,7 +228,7 @@
     font-family: 'EB Garamond', serif;
     font-size: 11px;
     letter-spacing: 0.3em;
-    color: var(--gold);
+    color: var(--gold-text);
     text-transform: uppercase;
   }
 
@@ -345,7 +345,7 @@
     font-family: 'EB Garamond', serif;
     font-size: 14px;
     letter-spacing: 0.2em;
-    color: var(--gold);
+    color: var(--gold-text);
     margin-bottom: 32px;
   }
 
@@ -399,7 +399,7 @@
   }
 
   .career-year {
-    color: var(--gold);
+    color: var(--gold-text);
     font-family: 'EB Garamond', serif;
     font-size: 14px;
     letter-spacing: 0.05em;
@@ -438,7 +438,7 @@
     font-family: 'EB Garamond', serif;
     font-size: 11px;
     letter-spacing: 0.25em;
-    color: var(--gold);
+    color: var(--gold-text);
     text-transform: uppercase;
     padding: 14px 0;
   }
@@ -609,7 +609,7 @@
   .faq-q-mark {
     font-family: 'EB Garamond', serif;
     font-size: 20px;
-    color: var(--gold);
+    color: var(--gold-text);
     flex-shrink: 0;
     font-style: italic;
   }
@@ -617,7 +617,7 @@
   .faq-toggle {
     margin-left: auto;
     font-size: 18px;
-    color: var(--gold);
+    color: var(--gold-text);
     transition: transform 0.3s;
     flex-shrink: 0;
   }
@@ -659,7 +659,7 @@
   .contact-block-label {
     font-size: 10px;
     letter-spacing: 0.3em;
-    color: var(--gold);
+    color: var(--gold-text);
     text-transform: uppercase;
     margin-bottom: 10px;
     font-family: 'EB Garamond', serif;
@@ -692,7 +692,7 @@
   }
 
   .form-required {
-    color: var(--gold);
+    color: var(--gold-text);
     margin-left: 4px;
   }
 
@@ -797,7 +797,7 @@
   .service-tools-label {
     font-size: 11px;
     letter-spacing: 0.2em;
-    color: var(--gold);
+    color: var(--gold-text);
     margin-bottom: 12px;
     font-family: 'EB Garamond', serif;
   }
@@ -837,7 +837,7 @@
     font-family: 'EB Garamond', serif;
     font-size: 11px;
     letter-spacing: 0.3em;
-    color: var(--gold);
+    color: var(--gold-text);
     text-transform: uppercase;
     margin-bottom: 14px;
   }
@@ -869,7 +869,7 @@
     font-family: 'EB Garamond', serif;
     font-size: 15px;
     letter-spacing: 0.06em;
-    color: var(--gold);
+    color: var(--gold-text);
     transition: color 0.25s;
   }
   .note-link:hover .note-mark { color: var(--gold-light); }
@@ -927,7 +927,7 @@
   .profile-back {
     display: inline-block;
     margin-top: 48px;
-    color: var(--gold);
+    color: var(--gold-text);
     text-decoration: none;
     font-size: 13px;
     letter-spacing: 0.1em;
@@ -951,7 +951,7 @@
   .service-icon {
     width: 52px;
     height: 52px;
-    color: var(--gold);
+    color: var(--gold-text);
     flex-shrink: 0;
   }
 
@@ -997,7 +997,7 @@
     font-family: 'EB Garamond', serif;
     font-size: 12px;
     letter-spacing: 0.25em;
-    color: var(--gold);
+    color: var(--gold-text);
     margin-bottom: 8px;
   }
   .flow-title {
@@ -1021,7 +1021,7 @@
     margin-bottom: 10px;
     font-size: 11px;
     letter-spacing: 0.1em;
-    color: var(--gold);
+    color: var(--gold-text);
     border: 1px solid var(--gold);
     padding: 2px 10px;
   }
@@ -1082,6 +1082,10 @@
     .mobile-cta a.cta-main { background: var(--gold); color: var(--navy); font-weight: 500; }
     body { padding-bottom: 52px; }
   }
+
+  /* 紺の地の上は明るい金のまま（2026-12-03 文字用の金に替えたため） */
+  #fees .section-label { color: var(--gold); }
+  .tool-link:hover > span:first-of-type { color: var(--gold-light) !important; border-color: var(--gold-light) !important; }
 </style>
 </head>
 <body>
@@ -1188,7 +1192,7 @@
           <li>法定相続情報一覧図の申出</li>
           <li>預貯金・株式の相続手続き支援</li>
           <li>遺言書の作成サポート</li>
-          <li><a href="tsue.html" style="color:var(--gold);">老後の備え「つえ」（遺言・任意後見・見守りの組み立て）</a></li>
+          <li><a href="tsue.html" style="color:var(--gold-text);">老後の備え「つえ」（遺言・任意後見・見守りの組み立て）</a></li>
         </ul>
       </div>
       <div class="service-card">
@@ -1239,9 +1243,9 @@
         </ul>
         <div class="service-tools">
           <div class="service-tools-label">Free Simulators</div>
-          <a href="tools/retirement_simulator.html" class="tool-link">▶ リタイアメント資金シミュレーター<span style="display:inline-block;margin-left:8px;font-size:10px;font-weight:600;color:var(--gold,#b8973e);border:1px solid var(--gold,#b8973e);border-radius:3px;padding:1px 6px;letter-spacing:0.05em;vertical-align:middle;">リニューアル</span><span style="display:block;margin-top:5px;font-size:11px;color:inherit;opacity:0.72;font-weight:400;line-height:1.6;letter-spacing:0.02em;">配偶者を含む世帯の資産推移に加え、新NISA・iDeCoの積立と節税の効果まで試算できます。</span></a>
-          <a href="tools/pension_simulator.html" class="tool-link">▶ 公的年金 かんたん試算<span style="display:inline-block;margin-left:8px;font-size:10px;font-weight:600;color:var(--gold,#b8973e);border:1px solid var(--gold,#b8973e);border-radius:3px;padding:1px 6px;letter-spacing:0.05em;vertical-align:middle;">リニューアル</span><span style="display:block;margin-top:5px;font-size:11px;color:inherit;opacity:0.72;font-weight:400;line-height:1.6;letter-spacing:0.02em;">繰上げ・繰下げや在職老齢年金に加え、世帯年金の合算と受給戦略の診断を表示します。</span></a>
-          <a href="tools/cashflow_table.html" class="tool-link">▶ ライフプランニング表<span style="display:inline-block;margin-left:8px;font-size:10px;font-weight:600;color:var(--gold,#b8973e);border:1px solid var(--gold,#b8973e);border-radius:3px;padding:1px 6px;letter-spacing:0.05em;vertical-align:middle;">リニューアル</span><span style="display:block;margin-top:5px;font-size:11px;color:inherit;opacity:0.72;font-weight:400;line-height:1.6;letter-spacing:0.02em;">お子様の進路（公立・私立）や住宅・年金まで反映し、ご家族の生涯収支を一覧化。公的統計に基づく全国平均もワンタッチで取り込めます。</span></a>
+          <a href="tools/retirement_simulator.html" class="tool-link">▶ リタイアメント資金シミュレーター<span style="display:inline-block;margin-left:8px;font-size:10px;font-weight:600;color:var(--gold-text,#806420);border:1px solid var(--gold,#b8973e);border-radius:3px;padding:1px 6px;letter-spacing:0.05em;vertical-align:middle;">リニューアル</span><span style="display:block;margin-top:5px;font-size:11px;color:inherit;opacity:0.72;font-weight:400;line-height:1.6;letter-spacing:0.02em;">配偶者を含む世帯の資産推移に加え、新NISA・iDeCoの積立と節税の効果まで試算できます。</span></a>
+          <a href="tools/pension_simulator.html" class="tool-link">▶ 公的年金 かんたん試算<span style="display:inline-block;margin-left:8px;font-size:10px;font-weight:600;color:var(--gold-text,#806420);border:1px solid var(--gold,#b8973e);border-radius:3px;padding:1px 6px;letter-spacing:0.05em;vertical-align:middle;">リニューアル</span><span style="display:block;margin-top:5px;font-size:11px;color:inherit;opacity:0.72;font-weight:400;line-height:1.6;letter-spacing:0.02em;">繰上げ・繰下げや在職老齢年金に加え、世帯年金の合算と受給戦略の診断を表示します。</span></a>
+          <a href="tools/cashflow_table.html" class="tool-link">▶ ライフプランニング表<span style="display:inline-block;margin-left:8px;font-size:10px;font-weight:600;color:var(--gold-text,#806420);border:1px solid var(--gold,#b8973e);border-radius:3px;padding:1px 6px;letter-spacing:0.05em;vertical-align:middle;">リニューアル</span><span style="display:block;margin-top:5px;font-size:11px;color:inherit;opacity:0.72;font-weight:400;line-height:1.6;letter-spacing:0.02em;">お子様の進路（公立・私立）や住宅・年金まで反映し、ご家族の生涯収支を一覧化。公的統計に基づく全国平均もワンタッチで取り込めます。</span></a>
           <p class="tool-link-note">どなたでも無料でご利用いただけます。ブラウザ内で計算するため、入力された情報は当事務所には送信されません。</p>
         </div>
       </div>
@@ -1435,12 +1439,12 @@
       </div>
       <div class="operations-row">
         <span class="ops-area">補助金活用支援</span>
-        <span>中小企業向けの補助金診断・事業計画書の作成支援　<a href="hojokin-shindan.html" style="color:var(--gold);white-space:nowrap;">無料診断ページ →</a></span>
+        <span>中小企業向けの補助金診断・事業計画書の作成支援　<a href="hojokin-shindan.html" style="color:var(--gold-text);white-space:nowrap;">無料診断ページ →</a></span>
         <span class="ops-tool">補助金活用支援ツール</span>
       </div>
       <div class="operations-row">
         <span class="ops-area">老後の備え</span>
-        <span>遺言・支え手の設計、説明スライド・動画の作成　<a href="tsue.html" style="color:var(--gold);white-space:nowrap;">ご案内 →</a></span>
+        <span>遺言・支え手の設計、説明スライド・動画の作成　<a href="tsue.html" style="color:var(--gold-text);white-space:nowrap;">ご案内 →</a></span>
         <span class="ops-tool">老後の備え支援ツール（つえ）</span>
       </div>
       <div class="operations-row">
@@ -1559,7 +1563,7 @@
           <span class="profile-badge">1級FP技能士</span>
           <span class="profile-badge">宅地建物取引士</span>
           <span class="profile-badge">G検定</span>
-          <span class="profile-badge" style="border-color:var(--gold);color:var(--gold);">兵庫県行政書士会　阪神支部</span>
+          <span class="profile-badge" style="border-color:var(--gold);color:var(--gold-text);">兵庫県行政書士会　阪神支部</span>
         </div>
         <div style="margin-top:12px; font-size:12px; color:var(--text-light); letter-spacing:0.08em;">研修・講習</div>
         <div>
@@ -1612,7 +1616,7 @@
           <div class="contact-block-note">オンライン相談も承ります</div>
         </div>
         <div style="margin-top:40px; padding: 24px; border: 1px solid var(--border); background: var(--white);">
-          <p style="font-size:12px; color:var(--gold); letter-spacing:0.15em; margin-bottom:10px; font-family:'EB Garamond',serif;">Free Consultation</p>
+          <p style="font-size:12px; color:var(--gold-text); letter-spacing:0.15em; margin-bottom:10px; font-family:'EB Garamond',serif;">Free Consultation</p>
           <p style="font-size:13px; color:var(--text-light); line-height:2;">初回相談は<strong style="color:var(--navy);">無料</strong>です。<br>お気軽にご連絡ください。</p>
         </div>
       </div>
